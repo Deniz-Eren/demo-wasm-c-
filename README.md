@@ -61,7 +61,7 @@ This project was heavily developed with the help of AI, specifically **ChatGPT**
 
 - This is a **WebAssembly demo**: the browser is executing your C++ code natively via WASM.
 - No interaction logic is implemented in JavaScript — the canvas state and drawing pipeline live fully in C++.
-- The canvas clears only the **visible region** before redraws, ensuring performance.
+- The canvas clears the **entire surface** before each redraw; pan/zoom transforms are applied via the Canvas2D API.
 
 ## License
 
